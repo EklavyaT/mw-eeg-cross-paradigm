@@ -1,0 +1,2 @@
+"n_subjects_estimable","n_positive","mean","median","boot_lo","boot_hi","wilcoxon_V","wilcoxon_p_one_sided","ttest_p_two_sided"
+43,23,2.25529713831989,0.283859516906324,-0.0365072248415714,5.6456883269483,585,0.0900123293795332,0.153707727560396

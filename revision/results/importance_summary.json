@@ -1,0 +1,140 @@
+{
+ "n": 12,
+ "grouped": {
+  "region:central": 0.0033201787491544898,
+  "region:eye": 0.008253788277742577,
+  "region:frontal": 0.001706735933751906,
+  "region:occipital": 0.0025089979418036093,
+  "region:parietal": 0.020070726015082346,
+  "region:temporal": 0.012103286753614793,
+  "family:band_ratio": -0.0006738659114259425,
+  "family:bandpower": 0.0002963279163292398,
+  "family:hjorth": 0.015302755248830463,
+  "family:relative_power": 0.01816073541148305,
+  "family:spectral_entropy": 0.010828599558113822
+ },
+ "region_only": {
+  "region:central": 0.5052496761844337,
+  "region:eye": 0.5510254350203126,
+  "region:frontal": 0.5107749896183212,
+  "region:occipital": 0.5095945682347655,
+  "region:parietal": 0.5503494194671353,
+  "region:temporal": 0.529099306983923
+ },
+ "region_drop": {
+  "region:central": -0.000985696826030664,
+  "region:eye": 0.0070197185848294525,
+  "region:frontal": -0.00041957381920292963,
+  "region:occipital": -0.009884549032392016,
+  "region:parietal": 0.009682831659553073,
+  "region:temporal": 0.007324439114789447
+ },
+ "riem_band_perm": {
+  "delta": 0.0034804580214851445,
+  "theta": 0.011269992278192786,
+  "alpha": 0.014267836715912226,
+  "beta": 0.015318684714594348
+ },
+ "top25": [
+  [
+   "eye_fixation_rate",
+   0.006804652139222389
+  ],
+  [
+   "CPZ__hjorth_complexity",
+   0.00556289611743187
+  ],
+  [
+   "FT8__hjorth_complexity",
+   0.0036072148392092677
+  ],
+  [
+   "TP8__hjorth_mobility",
+   0.0035316565417646234
+  ],
+  [
+   "PO4__hjorth_activity",
+   0.003127371341513814
+  ],
+  [
+   "F1__bp_beta",
+   0.002883767983857512
+  ],
+  [
+   "PO3__hjorth_activity",
+   0.0027316586091364393
+  ],
+  [
+   "FC2__rel_bp_beta",
+   0.002723354342172352
+  ],
+  [
+   "C5__bp_alpha",
+   0.002700998377671458
+  ],
+  [
+   "CP5__hjorth_complexity",
+   0.0026244127102091515
+  ],
+  [
+   "C4__bp_beta",
+   0.002454044149803157
+  ],
+  [
+   "FC3__bp_theta",
+   0.002373000398609171
+  ],
+  [
+   "PO4__hjorth_mobility",
+   0.0023423175526591546
+  ],
+  [
+   "P2__hjorth_complexity",
+   0.002321137952003108
+  ],
+  [
+   "C2__rel_bp_gamma",
+   0.0022755336870405925
+  ],
+  [
+   "TP8__spectral_entropy",
+   0.0022174025293491954
+  ],
+  [
+   "F6__hjorth_mobility",
+   0.0021406544605508584
+  ],
+  [
+   "PO7__hjorth_complexity",
+   0.0020877050759445415
+  ],
+  [
+   "O1__bp_gamma",
+   0.0020734298425052807
+  ],
+  [
+   "PZ__ratio_beta_alpha",
+   0.0020004021418207735
+  ],
+  [
+   "FCZ__hjorth_complexity",
+   0.001963715532630004
+  ],
+  [
+   "eye_blink_rate",
+   0.0019376087402834558
+  ],
+  [
+   "OZ__hjorth_mobility",
+   0.0019223752335573053
+  ],
+  [
+   "FCZ__spectral_entropy",
+   0.001897942691394718
+  ],
+  [
+   "POZ__spectral_entropy",
+   0.0018552757598516104
+  ]
+ ]
+}

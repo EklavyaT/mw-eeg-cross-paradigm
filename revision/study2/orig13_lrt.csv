@@ -1,0 +1,5 @@
+"simple","complex","chisq","df","p"
+"M1_subj_int","M2_crossed_int",271.501146339579,1,5.34249652904647e-61
+"M2_crossed_int","M3_slopes_freq_mw",162.430128323846,5,3.0030370145572e-33
+"M3_slopes_freq_mw","M4_max_subject",4.54373098863289,4,0.337393563938888
+"M4_max_subject","M5_maximal",166.567301030271,2,6.76659445497632e-37

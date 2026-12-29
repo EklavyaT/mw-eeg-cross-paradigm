@@ -1,0 +1,60 @@
+
+=== orig6  N=6
+  band_alpha       AUROC 0.531±0.036 CI[0.507,0.560] >0.5:5/6 p_t=0.0872 AP 0.210 (prev 0.185) balacc 0.517 sens 0.28 spec 0.75 Brier 0.220 ECE 0.257
+  band_beta        AUROC 0.528±0.075 CI[0.472,0.582] >0.5:5/6 p_t=0.406 AP 0.217 (prev 0.185) balacc 0.516 sens 0.31 spec 0.73 Brier 0.218 ECE 0.254
+  band_delta       AUROC 0.517±0.018 CI[0.504,0.529] >0.5:4/6 p_t=0.0633 AP 0.201 (prev 0.185) balacc 0.512 sens 0.32 spec 0.70 Brier 0.226 ECE 0.268
+  band_theta       AUROC 0.524±0.040 CI[0.499,0.557] >0.5:5/6 p_t=0.203 AP 0.208 (prev 0.185) balacc 0.507 sens 0.33 spec 0.68 Brier 0.226 ECE 0.270
+  early_fusion     AUROC 0.526±0.040 CI[0.500,0.557] >0.5:4/6 p_t=0.167 AP 0.212 (prev 0.185) balacc 0.513 sens 0.27 spec 0.76 Brier 0.278 ECE 0.278
+  eye              AUROC 0.537±0.092 CI[0.470,0.600] >0.5:5/6 p_t=0.376 AP 0.227 (prev 0.185) balacc 0.525 sens 0.46 spec 0.59 Brier 0.248 ECE 0.309
+  riem19           AUROC 0.544±0.058 CI[0.505,0.588] >0.5:5/6 p_t=0.123 AP 0.222 (prev 0.185) balacc 0.521 sens 0.33 spec 0.71 Brier 0.226 ECE 0.277
+  riem19_bal       AUROC 0.539±0.063 CI[0.499,0.590] >0.5:5/6 p_t=0.189 AP 0.221 (prev 0.185) balacc 0.519 sens 0.25 spec 0.79 Brier 0.227 ECE 0.279
+  riem19_ica       AUROC 0.548±0.062 CI[0.503,0.594] >0.5:5/6 p_t=0.118 AP 0.228 (prev 0.185) balacc 0.512 sens 0.34 spec 0.68 Brier 0.228 ECE 0.279
+  riem19_nogap     AUROC 0.533±0.072 CI[0.484,0.586] >0.5:4/6 p_t=0.312 AP 0.225 (prev 0.190) balacc 0.518 sens 0.28 spec 0.76 Brier 0.223 ECE 0.267
+  riem19_pure      AUROC 0.549±0.063 CI[0.510,0.599] >0.5:5/6 p_t=0.118 AP 0.210 (prev 0.165) balacc 0.526 sens 0.31 spec 0.74 Brier 0.220 ECE 0.289
+  riem19_shift-4   AUROC 0.568±0.071 CI[0.519,0.624] >0.5:5/6 p_t=0.0652 AP 0.241 (prev 0.185) balacc 0.535 sens 0.33 spec 0.74 Brier 0.223 ECE 0.273
+  riem19_shift-8   AUROC 0.584±0.061 CI[0.540,0.634] >0.5:5/6 p_t=0.0199 AP 0.250 (prev 0.183) balacc 0.538 sens 0.30 spec 0.78 Brier 0.219 ECE 0.269
+  riem19_shift4    AUROC 0.521±0.041 CI[0.495,0.555] >0.5:4/6 p_t=0.267 AP 0.209 (prev 0.186) balacc 0.515 sens 0.30 spec 0.73 Brier 0.226 ECE 0.272
+  riem19_shift8    AUROC 0.520±0.043 CI[0.489,0.555] >0.5:5/6 p_t=0.306 AP 0.209 (prev 0.187) balacc 0.508 sens 0.26 spec 0.75 Brier 0.223 ECE 0.265
+  riem8            AUROC 0.537±0.071 CI[0.493,0.596] >0.5:4/6 p_t=0.256 AP 0.227 (prev 0.185) balacc 0.527 sens 0.40 spec 0.66 Brier 0.229 ECE 0.276
+  spectral         AUROC 0.524±0.034 CI[0.500,0.549] >0.5:4/6 p_t=0.146 AP 0.210 (prev 0.185) balacc 0.512 sens 0.27 spec 0.75 Brier 0.279 ECE 0.279
+  tests: {"riem19_vs_riem8": {"n": 6, "mean_diff": -0.006536595270502747, "wilcoxon_p": 0.4375}, "riem19_vs_riem19_ica": {"n": 6, "mean_diff": 0.004402724195127976, "wilcoxon_p": 0.4375}, "riem19_vs_riem19_bal": {"n": 6, "mean_diff": -0.004423429073537562, "wilcoxon_p": 0.84375}, "riem19_vs_riem19_pure": {"n": 6, "mean_diff": 0.004903960557487384, "wilcoxon_p": 0.84375}, "riem19_vs_riem19_nogap": {"n": 6, "mean_diff": -0.01065876405961099, "wilcoxon_p": 0.4375}, "riem19_vs_spectral": {"n": 6, "mean_diff": -0.01991864405194249, "wilcoxon_p": 0.3125}, "riem19_vs_early_fusion": {"n": 6, "mean_diff": -0.017593918411593735, "wilcoxon_p": 0.4375}, "bands_friedman": {"n": 6, "chi2": 2.200000000000003, "p": 0.5319483712104878, "pairwise_holm": {"band_delta vs band_theta": 1.0, "band_delta vs band_alpha": 1.0, "band_delta vs band_beta": 1.0, "band_theta vs band_alpha": 1.0, "band_theta vs band_beta": 1.0, "band_alpha vs band_beta": 1.0}}, "label_shift_seconds_vs_auroc": {"-4.0": 0.584284016118211, "-2.0": 0.5680049961275965, "0.0": 0.5436539395507701, "2.0": 0.5210710618264254, "4.0": 0.520128072737429}}
+
+=== orig13_incl  N=13
+  band_alpha       AUROC 0.539±0.049 CI[0.515,0.566] >0.5:10/13 p_t=0.0139 AP 0.130 (prev 0.111) balacc 0.512 sens 0.20 spec 0.83 Brier 0.172 ECE 0.259
+  band_beta        AUROC 0.556±0.067 CI[0.520,0.589] >0.5:11/13 p_t=0.0113 AP 0.138 (prev 0.111) balacc 0.517 sens 0.19 spec 0.84 Brier 0.156 ECE 0.228
+  band_delta       AUROC 0.510±0.032 CI[0.493,0.527] >0.5:8/13 p_t=0.287 AP 0.124 (prev 0.111) balacc 0.508 sens 0.23 spec 0.78 Brier 0.182 ECE 0.276
+  band_theta       AUROC 0.535±0.073 CI[0.496,0.574] >0.5:9/13 p_t=0.111 AP 0.131 (prev 0.111) balacc 0.512 sens 0.23 spec 0.80 Brier 0.177 ECE 0.269
+  early_fusion     AUROC 0.534±0.058 CI[0.503,0.563] >0.5:9/13 p_t=0.0588 AP 0.140 (prev 0.111) balacc 0.523 sens 0.18 spec 0.86 Brier 0.172 ECE 0.174
+  eye              AUROC 0.569±0.124 CI[0.502,0.632] >0.5:11/13 p_t=0.0681 AP 0.164 (prev 0.111) balacc 0.555 sens 0.48 spec 0.63 Brier 0.231 ECE 0.348
+  riem19           AUROC 0.556±0.066 CI[0.523,0.590] >0.5:10/13 p_t=0.0097 AP 0.140 (prev 0.111) balacc 0.518 sens 0.24 spec 0.80 Brier 0.184 ECE 0.288
+  riem19_bal       AUROC 0.556±0.070 CI[0.520,0.592] >0.5:10/13 p_t=0.0139 AP 0.141 (prev 0.111) balacc 0.513 sens 0.16 spec 0.87 Brier 0.207 ECE 0.332
+  riem19_ica       AUROC 0.568±0.069 CI[0.533,0.605] >0.5:11/13 p_t=0.00409 AP 0.142 (prev 0.111) balacc 0.511 sens 0.25 spec 0.78 Brier 0.187 ECE 0.292
+  riem19_nogap     AUROC 0.547±0.081 CI[0.504,0.589] >0.5:9/13 p_t=0.0609 AP 0.143 (prev 0.114) balacc 0.517 sens 0.19 spec 0.85 Brier 0.179 ECE 0.279
+  riem19_pure      AUROC 0.569±0.082 CI[0.527,0.613] >0.5:10/13 p_t=0.0106 AP 0.128 (prev 0.095) balacc 0.517 sens 0.20 spec 0.83 Brier 0.170 ECE 0.282
+  riem19_shift-4   AUROC 0.575±0.085 CI[0.531,0.619] >0.5:10/13 p_t=0.00782 AP 0.158 (prev 0.111) balacc 0.529 sens 0.24 spec 0.82 Brier 0.181 ECE 0.284
+  riem19_shift-8   AUROC 0.579±0.112 CI[0.523,0.641] >0.5:10/13 p_t=0.0257 AP 0.173 (prev 0.110) balacc 0.543 sens 0.26 spec 0.83 Brier 0.179 ECE 0.283
+  riem19_shift4    AUROC 0.525±0.070 CI[0.491,0.563] >0.5:7/13 p_t=0.222 AP 0.131 (prev 0.112) balacc 0.513 sens 0.22 spec 0.80 Brier 0.186 ECE 0.290
+  riem19_shift8    AUROC 0.529±0.050 CI[0.503,0.555] >0.5:10/13 p_t=0.0595 AP 0.130 (prev 0.112) balacc 0.508 sens 0.20 spec 0.82 Brier 0.187 ECE 0.291
+  riem8            AUROC 0.548±0.087 CI[0.503,0.596] >0.5:8/13 p_t=0.0682 AP 0.142 (prev 0.111) balacc 0.516 sens 0.26 spec 0.77 Brier 0.180 ECE 0.268
+  spectral         AUROC 0.516±0.043 CI[0.494,0.538] >0.5:8/13 p_t=0.198 AP 0.131 (prev 0.111) balacc 0.515 sens 0.17 spec 0.86 Brier 0.173 ECE 0.176
+  tests: {"riem19_vs_riem8": {"n": 13, "mean_diff": -0.007513050408594748, "wilcoxon_p": 0.454833984375}, "riem19_vs_riem19_ica": {"n": 13, "mean_diff": 0.012070914701896888, "wilcoxon_p": 0.414306640625}, "riem19_vs_riem19_bal": {"n": 13, "mean_diff": -0.00034737823166748085, "wilcoxon_p": 0.892578125}, "riem19_vs_riem19_pure": {"n": 13, "mean_diff": 0.012793274945426206, "wilcoxon_p": 0.243896484375}, "riem19_vs_riem19_nogap": {"n": 13, "mean_diff": -0.009359290409992189, "wilcoxon_p": 0.305419921875}, "riem19_vs_spectral": {"n": 13, "mean_diff": -0.03967343305954578, "wilcoxon_p": 0.080322265625}, "riem19_vs_early_fusion": {"n": 13, "mean_diff": -0.02230829123358332, "wilcoxon_p": 0.375732421875}, "bands_friedman": {"n": 13, "chi2": 3.184615384615398, "p": 0.3640275622913035, "pairwise_holm": {"band_delta vs band_theta": 1.0, "band_delta vs band_alpha": 0.838623046875, "band_delta vs band_beta": 0.5654296875, "band_theta vs band_alpha": 1.0, "band_theta vs band_beta": 1.0, "band_alpha vs band_beta": 1.0}}, "label_shift_seconds_vs_auroc": {"-4.0": 0.5792039909624105, "-2.0": 0.5749158358572054, "0.0": 0.5559332569460131, "2.0": 0.5248610069381165, "4.0": 0.5286986543550036}}
+
+=== all44_incl  N=44
+  band_alpha       AUROC 0.542±0.087 CI[0.517,0.568] >0.5:31/44 p_t=0.00272 AP 0.113 (prev 0.090) balacc 0.514 sens 0.17 spec 0.86 Brier 0.158 ECE 0.255
+  band_beta        AUROC 0.552±0.088 CI[0.526,0.577] >0.5:36/44 p_t=0.000298 AP 0.114 (prev 0.090) balacc 0.510 sens 0.14 spec 0.89 Brier 0.142 ECE 0.225
+  band_delta       AUROC 0.521±0.070 CI[0.501,0.542] >0.5:32/44 p_t=0.0484 AP 0.105 (prev 0.090) balacc 0.510 sens 0.21 spec 0.81 Brier 0.171 ECE 0.278
+  band_theta       AUROC 0.522±0.092 CI[0.494,0.548] >0.5:31/44 p_t=0.116 AP 0.107 (prev 0.090) balacc 0.511 sens 0.19 spec 0.83 Brier 0.164 ECE 0.267
+  early_fusion     AUROC 0.555±0.092 CI[0.529,0.582] >0.5:32/44 p_t=0.000284 AP 0.123 (prev 0.090) balacc 0.522 sens 0.16 spec 0.88 Brier 0.149 ECE 0.153
+  eye              AUROC 0.580±0.109 CI[0.548,0.612] >0.5:35/44 p_t=1.63e-05 AP 0.144 (prev 0.090) balacc 0.561 sens 0.47 spec 0.65 Brier 0.223 ECE 0.354
+  riem19           AUROC 0.561±0.092 CI[0.533,0.588] >0.5:37/44 p_t=6.77e-05 AP 0.123 (prev 0.090) balacc 0.517 sens 0.17 spec 0.86 Brier 0.168 ECE 0.283
+  riem19_bal       AUROC 0.560±0.091 CI[0.534,0.587] >0.5:35/44 p_t=7.39e-05 AP 0.123 (prev 0.090) balacc 0.511 sens 0.10 spec 0.92 Brier 0.204 ECE 0.350
+  riem19_ica       AUROC 0.564±0.097 CI[0.536,0.593] >0.5:36/44 p_t=8.03e-05 AP 0.123 (prev 0.090) balacc 0.516 sens 0.17 spec 0.86 Brier 0.166 ECE 0.279
+  riem19_nogap     AUROC 0.559±0.099 CI[0.530,0.588] >0.5:35/44 p_t=0.000261 AP 0.125 (prev 0.092) balacc 0.515 sens 0.14 spec 0.89 Brier 0.165 ECE 0.278
+  riem19_pure      AUROC 0.563±0.111 CI[0.529,0.594] >0.5:33/43 p_t=0.000634 AP 0.103 (prev 0.074) balacc 0.513 sens 0.14 spec 0.89 Brier 0.154 ECE 0.274
+  riem19_shift-4   AUROC 0.583±0.091 CI[0.556,0.609] >0.5:37/44 p_t=3.4e-07 AP 0.133 (prev 0.089) balacc 0.525 sens 0.20 spec 0.85 Brier 0.171 ECE 0.289
+  riem19_shift-8   AUROC 0.585±0.089 CI[0.560,0.612] >0.5:36/44 p_t=1.2e-07 AP 0.141 (prev 0.087) balacc 0.532 sens 0.20 spec 0.86 Brier 0.170 ECE 0.289
+  riem19_shift4    AUROC 0.528±0.068 CI[0.509,0.549] >0.5:29/44 p_t=0.00865 AP 0.112 (prev 0.090) balacc 0.509 sens 0.15 spec 0.87 Brier 0.170 ECE 0.284
+  riem19_shift8    AUROC 0.517±0.070 CI[0.495,0.536] >0.5:32/44 p_t=0.11 AP 0.106 (prev 0.090) balacc 0.503 sens 0.14 spec 0.86 Brier 0.175 ECE 0.291
+  riem8            AUROC 0.541±0.105 CI[0.510,0.571] >0.5:32/44 p_t=0.0129 AP 0.119 (prev 0.090) balacc 0.522 sens 0.24 spec 0.81 Brier 0.165 ECE 0.262
+  spectral         AUROC 0.541±0.090 CI[0.514,0.568] >0.5:31/44 p_t=0.00466 AP 0.115 (prev 0.090) balacc 0.516 sens 0.15 spec 0.88 Brier 0.151 ECE 0.156
+  tests: {"riem19_vs_riem8": {"n": 44, "mean_diff": -0.01999917720843927, "wilcoxon_p": 0.0062867358791436345}, "riem19_vs_riem19_ica": {"n": 44, "mean_diff": 0.003055193991063564, "wilcoxon_p": 0.5437091915644032}, "riem19_vs_riem19_bal": {"n": 44, "mean_diff": -0.0004168213277487886, "wilcoxon_p": 0.949340595272929}, "riem19_vs_riem19_pure": {"n": 43, "mean_diff": 0.003294067761334296, "wilcoxon_p": 0.6799748889393413}, "riem19_vs_riem19_nogap": {"n": 44, "mean_diff": -0.0016179664799522216, "wilcoxon_p": 0.8217495229185943}, "riem19_vs_spectral": {"n": 44, "mean_diff": -0.0203159171480609, "wilcoxon_p": 0.1014516336615543}, "riem19_vs_early_fusion": {"n": 44, "mean_diff": -0.005850375709697281, "wilcoxon_p": 0.7072096426937833}, "bands_friedman": {"n": 44, "chi2": 6.845454545454459, "p": 0.07699024111389473, "pairwise_holm": {"band_delta vs band_theta": 1.0, "band_delta vs band_alpha": 0.5267242029672161, "band_delta vs band_beta": 0.4048202402843799, "band_theta vs band_alpha": 0.5267242029672161, "band_theta vs band_beta": 0.4048202402843799, "band_alpha vs band_beta": 1.0}}, "label_shift_seconds_vs_auroc": {"-4.0": 0.5851152828390647, "-2.0": 0.5825297915407718, "0.0": 0.5608829573711103, "2.0": 0.5283487579919142, "4.0": 0.5172282220266315}}

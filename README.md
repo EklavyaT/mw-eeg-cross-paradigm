@@ -59,6 +59,10 @@ Install dependencies with `pip install -r requirements.txt`.
 
 Note on the `experiments/` scripts: they were executed in a checkpointed sandbox with a per-invocation time budget; run them repeatedly or leave `BUDGET_S` unset to run to completion in one invocation. Intermediate covariances are cached under `WORK_DIR` (default `.work`).
 
+## Journal revision: 44-participant ROAMM release
+
+`revision/` holds the code and results for the extended journal manuscript, "Limits of EEG-based mind-wandering detection in video watching and naturalistic reading: a leakage-controlled cross-dataset evaluation" (H. Rengan, V. Pangracious, E. Tomar). See `revision/README.md`.
+
 ## Acknowledgment
 
 The authors used Claude (Anthropic) to assist with drafting, editing, and revision-stage analysis engineering; all research design, analysis decisions, and interpretation were performed by the authors.

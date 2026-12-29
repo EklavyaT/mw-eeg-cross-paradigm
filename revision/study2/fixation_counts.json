@@ -1,0 +1,69 @@
+{
+ "all_fixations": 710500,
+ "first_pass_fixations": 411306,
+ "first_pass_on_word": 397371,
+ "word_types": 2713,
+ "types_matched_pct": 89.45816439366016,
+ "analysed_fixations_all44": 367876,
+ "analysed_fixations_orig13": 111464,
+ "n_subjects": 44,
+ "orig13_mw_fixations": 10353,
+ "orig13_mw_rate": 0.09288200674657289,
+ "orig13_mean_dur": 207.52529964831695,
+ "orig13_first_pass_fixation_sample_rows_est": 6722349,
+ "orig13_first_pass_fixations": 124897,
+ "per_subject_orig13": {
+  "s10014": {
+   "n": 6056,
+   "n_mw": 1229
+  },
+  "s10081": {
+   "n": 6123,
+   "n_mw": 462
+  },
+  "s10089": {
+   "n": 9468,
+   "n_mw": 251
+  },
+  "s10100": {
+   "n": 5439,
+   "n_mw": 720
+  },
+  "s10117": {
+   "n": 9692,
+   "n_mw": 1601
+  },
+  "s10125": {
+   "n": 10023,
+   "n_mw": 1459
+  },
+  "s10144": {
+   "n": 13509,
+   "n_mw": 199
+  },
+  "s10148": {
+   "n": 9675,
+   "n_mw": 411
+  },
+  "s10153": {
+   "n": 7646,
+   "n_mw": 1189
+  },
+  "s10173": {
+   "n": 8450,
+   "n_mw": 159
+  },
+  "s10177": {
+   "n": 7805,
+   "n_mw": 465
+  },
+  "s10180": {
+   "n": 7477,
+   "n_mw": 1804
+  },
+  "s10186": {
+   "n": 10101,
+   "n_mw": 404
+  }
+ }
+}
